@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeltaX Genome Intelligence</title><link rel="stylesheet" href="site.css"><script type="module" src="site.mjs"></script></head>
+<body><header><img src="https://raw.githubusercontent.com/CarlosVargasM/DeltaX-AgroEconomy/main/docs/logo-oficial.webp" alt="DeltaX"><b>DeltaX Genome Intelligence</b><span>Genómica de cultivos</span></header>
+<main>
+<div><h1>Comparar una muestra de café</h1><p class="muted">Se compara con el panel público de World Coffee Research. El cálculo se hace en este navegador y la muestra no se envía a ningún servidor.</p></div>
+<section><h2>Muestra</h2>
+<label>Ejemplo del panel<select id="sample" disabled><option value="">Preparando el motor…</option></select></label>
+<label>Archivo JSON propio<input id="file" type="file" accept=".json,application/json"></label>
+<div><label style="display:grid">Marcadores<textarea id="profile" rows="6" spellcheck="false" placeholder='{"Ca0468": "C:C", "Ca0516": "T:T"}'></textarea></label></div>
+<button id="compare" disabled>Comparar</button><p id="status" role="status">Preparando el motor…</p></section>
+<section><h2>Resultado</h2><p id="summary">Elige un ejemplo o escribe los marcadores de una muestra.</p><div class="scroll"><table id="matches"></table></div><p class="muted">La semejanza con una referencia es orientativa: no certifica la variedad.</p></section>
+<section><h2>Genomas de referencia</h2><label>Cultivo<select id="organism"><option value="">Todos</option></select></label><p id="genomeCount" role="status"></p><div class="scroll"><table id="genomes"></table></div></section>
+<section><h2>Fuentes científicas</h2><label>Cultivo<select id="crop"><option value="">Todos</option></select></label><p id="sourceCount" role="status"></p><div class="scroll"><table id="sources"></table></div></section>
+</main></body></html>
