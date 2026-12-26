@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "wcr-snp",
+      "name": "World Coffee Research — SNP KASP",
+      "url": "https://worldcoffeeresearch.org/es/resources/arabica-ldp-snp-marker-panel",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "snp",
+        "huella_genetica"
+      ],
+      "notes": "Panel de referencia de 45 marcadores y 23 variedades según la ficha; verificar versión y términos del archivo antes de importar.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "wcr-genome",
+      "name": "World Coffee Research — Red Bourbon",
+      "url": "https://worldcoffeeresearch.org/resources/coffea-arabica-genome",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion"
+      ],
+      "notes": "Uso de investigación no comercial; la ficha exige no redistribuir los archivos fuera del grupo de investigación. No subir datos crudos al repositorio público.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "wcr-varieties",
+      "name": "World Coffee Research — catálogo",
+      "url": "https://varieties.worldcoffeeresearch.org/",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "variedad",
+        "fenotipo"
+      ],
+      "notes": "Catálogo agronómico; no equivale a huella molecular.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "coffee-hub",
+      "name": "Coffee Genome Hub",
+      "url": "https://coffee-genome-hub.southgreen.fr/organisms/1",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion",
+        "marcador"
+      ],
+      "notes": "Verificar términos por ensamblaje y versión.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "geisha",
+      "name": "Publicación genoma Geisha (G3)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708220/",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "genoma",
+        "publicacion"
+      ],
+      "notes": "Verificar identificadores de acceso y licencia del conjunto de datos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "kona-typica",
+      "name": "Scientific Data — Kona Typica",
+      "url": "https://www.nature.com/articles/s41597-025-05658-6",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "genoma",
+        "publicacion"
+      ],
+      "notes": "Verificar identificadores de acceso y licencia del conjunto de datos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "icgd",
+      "name": "International Cocoa Germplasm Database",
+      "url": "https://icgd.reading.ac.uk/index.php",
+      "crops": [
+        "cacao"
+      ],
+      "kinds": [
+        "germoplasma",
+        "snp",
+        "fenotipo"
+      ],
+      "notes": "Huellas SNP y datos de clones; comprobar condiciones de exportación.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "cacao-populations",
+      "name": "Estudio de diferenciación genética del cacao",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2551746/",
+      "crops": [
+        "cacao"
+      ],
+      "kinds": [
+        "marcador",
+        "poblacion",
+        "publicacion"
+      ],
+      "notes": "Clasificación de poblaciones; no inferir identidad de una planta individual.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "banana-hub",
+      "name": "Banana Genome Hub",
+      "url": "https://banana-genome-hub.southgreen.fr/organisms",
+      "crops": [
+        "platano",
+        "banano"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion"
+      ],
+      "notes": "Asegurar ploidía y subgenomas A/B y versión del ensamblaje.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "mgis",
+      "name": "Musa Germplasm Information System",
+      "url": "https://www.crop-diversity.org/mgis/",
+      "crops": [
+        "platano",
+        "banano"
+      ],
+      "kinds": [
+        "germoplasma",
+        "fenotipo",
+        "geografia"
+      ],
+      "notes": "Coordenadas de accesiones no demuestran cultivo actual.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "maizegdb",
+      "name": "MaizeGDB",
+      "url": "https://www.maizegdb.org/genome/",
+      "crops": [
+        "maiz"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion"
+      ],
+      "notes": "Verificar ensamblajes y condiciones de los archivos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "rice-snp",
+      "name": "Rice SNP-Seek",
+      "url": "https://snp-seek.org/",
+      "crops": [
+        "arroz"
+      ],
+      "kinds": [
+        "snp",
+        "genoma"
+      ],
+      "notes": "Espejo indicado por IRRI; confirmar disponibilidad y versión.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "spuddb",
+      "name": "SpudDB",
+      "url": "https://spuddb.uga.edu/",
+      "crops": [
+        "papa"
+      ],
+      "kinds": [
+        "genoma",
+        "snp",
+        "anotacion"
+      ],
+      "notes": "Verificar ploidía, referencia y términos por conjunto.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "legumeinfo",
+      "name": "Legume Information System",
+      "url": "https://www.legumeinfo.org/download/phaseolus/",
+      "crops": [
+        "frijol"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion"
+      ],
+      "notes": "Incluye varias accesiones de Phaseolus; conservar especie.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "cassavabase",
+      "name": "CassavaBase",
+      "url": "https://cassavabase.org/",
+      "crops": [
+        "yuca"
+      ],
+      "kinds": [
+        "genoma",
+        "marcador",
+        "fenotipo"
+      ],
+      "notes": "Verificar permisos de conjuntos y ensayos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "citrus-hub",
+      "name": "Citrus Genome Hub",
+      "url": "https://citrus-genome-hub.southgreen.fr/",
+      "crops": [
+        "citricos"
+      ],
+      "kinds": [
+        "genoma",
+        "anotacion",
+        "snp"
+      ],
+      "notes": "Verificar especie, genotipos y ensamblaje.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "genesys",
+      "name": "Genesys PGR",
+      "url": "https://www.genesys-pgr.org/",
+      "crops": [
+        "*"
+      ],
+      "kinds": [
+        "germoplasma",
+        "fenotipo",
+        "geografia"
+      ],
+      "notes": "Metadatos de accesiones; no todos tienen datos moleculares. Revisar términos por proveedor.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "cgiar",
+      "name": "CGIAR Genebanks",
+      "url": "https://genebanks.cgiar.org/",
+      "crops": [
+        "*"
+      ],
+      "kinds": [
+        "germoplasma",
+        "fenotipo"
+      ],
+      "notes": "Catalogación mundial; condiciones de acceso a material físico son distintas de las de datos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "catie-coffee",
+      "name": "Genesys — CATIE colección núcleo café",
+      "url": "https://www.genesys-pgr.org/datasets/4279150a-ed61-47bc-abdb-215c95d11259",
+      "crops": [
+        "cafe"
+      ],
+      "kinds": [
+        "germoplasma",
+        "fenotipo",
+        "geografia"
+      ],
+      "notes": "Conjunto de caracterización 2017; verificar condiciones y metadatos.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    },
+    {
+      "id": "ncbi-genbank",
+      "name": "NCBI GenBank",
+      "url": "https://www.ncbi.nlm.nih.gov/genbank/",
+      "crops": [
+        "*"
+      ],
+      "kinds": [
+        "genoma",
+        "secuencia"
+      ],
+      "notes": "Conservar accesión y versión, organismo y publicación; revisar condiciones del registro.",
+      "ingestion_status": "catalogado",
+      "terms_status": "verificar_por_dataset"
+    }
+  ]
+}
