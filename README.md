@@ -1,6 +1,8 @@
 # DeltaX-GenomeIntelligence
 Global plant genomics and agricultural biodiversity intelligence platform.
 
+Página: https://carlosvargasm.github.io/DeltaX-GenomeIntelligence/ — comparación de muestras de café con el motor `genomeintel/coffee.py`, genomas de referencia y fuentes.
+
 ## Objetivo
 Investigación, desarrollo tecnológico, análisis y demostraciones **no comerciales**. Atlas genómico mundial, independiente de CoffeeProbability y reutilizable en otros módulos DeltaX. Aplicación inicial: El Salvador, Perú, República Dominicana y Panamá; **las fuentes y referencias pueden proceder de cualquier país**.
 
