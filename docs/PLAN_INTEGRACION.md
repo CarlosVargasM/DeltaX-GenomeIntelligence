@@ -13,3 +13,6 @@
 12. Automatizar versionado, pruebas de regresión y auditoría de datos.
 
 No imponer que las referencias correspondan al mismo país, ni restricciones comerciales a la finalidad de uso no comercial de DeltaX. Respetar las condiciones reales de cada fuente; catálogo, accesión, secuencia y perfil molecular son entidades diferentes. No utilizar imágenes satelitales como confirmación de ADN.
+
+## Evidencia de avance de etapa 2
+Se recuperaron y verificaron doce plastomas RefSeq, metadatos de doce ensamblajes actuales y seis suprimidos, y un panel CC0 WCR. Se añadieron herramientas de integridad y concordancia exploratoria. Continúan pendientes las descargas de secuencias nucleares completas, importación VCF/GFF3, perfiles de otros cultivos, calibración y validación independiente, API e interfaz. El panel WCR presenta colisiones de identificadores y diferencias entre la descripción y el archivo descargado; no tratar los conflictos como datos confirmados de identidad.

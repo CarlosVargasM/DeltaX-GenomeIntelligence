@@ -1,0 +1,98 @@
+[
+  {
+    "accession": "NC_008535.1",
+    "organism": "Coffea arabica",
+    "crop": "cafe",
+    "expected_length": 155189,
+    "taxid": 13443,
+    "catalog_title": "Coffea arabica chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_014676.2",
+    "organism": "Theobroma cacao",
+    "crop": "cacao",
+    "expected_length": 160619,
+    "taxid": 3641,
+    "catalog_title": "Theobroma cacao chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_065468.1",
+    "organism": "Musa acuminata",
+    "crop": "banano",
+    "expected_length": 170299,
+    "taxid": 214697,
+    "catalog_title": "Musa acuminata cv. Grand Nain chloroplast complete genome"
+  },
+  {
+    "accession": "NC_028439.1",
+    "organism": "Musa balbisiana",
+    "crop": "platano/banano (progenitor B)",
+    "expected_length": 169503,
+    "taxid": 52838,
+    "catalog_title": "Musa balbisiana chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_001666.2",
+    "organism": "Zea mays",
+    "crop": "maiz",
+    "expected_length": 140384,
+    "taxid": 4577,
+    "catalog_title": "Zea mays chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_031333.1",
+    "organism": "Oryza sativa",
+    "crop": "arroz",
+    "expected_length": 134502,
+    "taxid": 4530,
+    "catalog_title": "Oryza sativa cultivar TN1 chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_008096.2",
+    "organism": "Solanum tuberosum",
+    "crop": "papa",
+    "expected_length": 155296,
+    "taxid": 4113,
+    "catalog_title": "Solanum tuberosum chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_009259.1",
+    "organism": "Phaseolus vulgaris",
+    "crop": "frijol",
+    "expected_length": 150285,
+    "taxid": 3885,
+    "catalog_title": "Phaseolus vulgaris chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_010433.1",
+    "organism": "Manihot esculenta",
+    "crop": "yuca",
+    "expected_length": 161453,
+    "taxid": 3983,
+    "catalog_title": "Manihot esculenta chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_008334.1",
+    "organism": "Citrus sinensis",
+    "crop": "citricos",
+    "expected_length": 160129,
+    "taxid": 2711,
+    "catalog_title": "Citrus sinensis chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_035239.1",
+    "organism": "Mangifera indica",
+    "crop": "mango",
+    "expected_length": 157780,
+    "taxid": 29780,
+    "catalog_title": "Mangifera indica chloroplast, complete genome"
+  },
+  {
+    "accession": "NC_031189.1",
+    "organism": "Persea americana",
+    "crop": "aguacate",
+    "expected_length": 152723,
+    "taxid": 3435,
+    "catalog_title": "Persea americana voucher SY1359 chloroplast, complete genome"
+  }
+]

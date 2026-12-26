@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-26T01:45:18.057219+00:00",
+  "provider": "NCBI Datasets",
+  "records": [
+    {
+      "accession": "GCA_000208745.2",
+      "current_accession": "GCA_000208745.2",
+      "paired_accession": "GCF_000208745.1",
+      "organism": "Theobroma cacao",
+      "tax_id": 3641,
+      "cultivar_or_isolate": {
+        "cultivar": "B97-61/B2"
+      },
+      "assembly_name": "Criollo_cocoa_genome_V2",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJEB14326",
+      "biosample": "SAMEA4028428",
+      "origin_reported": null,
+      "release_date": "2016-07-09",
+      "total_sequence_length_bp": 324719311,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_000208745.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000208745.2/",
+      "source_report_sha256_canonical_json": "3a45b95c381dfcf0d10fa12918671af297b8cf5c294b6a9be7012d9eaf936168",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_000313855.2",
+      "current_accession": "GCA_000313855.2",
+      "paired_accession": "GCF_000313855.2",
+      "organism": "Musa acuminata subsp. malaccensis",
+      "tax_id": 214687,
+      "cultivar_or_isolate": {
+        "strain": "Doubled-haploid Pahang (DH-Pahang)"
+      },
+      "assembly_name": "ASM31385v2",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJEA82777",
+      "biosample": "SAMEA2272344",
+      "origin_reported": null,
+      "release_date": "2012-11-14",
+      "total_sequence_length_bp": 472231289,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_000313855.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000313855.2/",
+      "source_report_sha256_canonical_json": "7dc56f7db26fa3388cb65998c21b9d195aa9328d928b5b85d7a66da58eebc9ec",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_000317415.1",
+      "current_accession": "GCA_000317415.1",
+      "paired_accession": "GCF_000317415.1",
+      "organism": "Citrus sinensis",
+      "tax_id": 2711,
+      "cultivar_or_isolate": {
+        "cultivar": "Valencia"
+      },
+      "assembly_name": "Csi_valencia_1.0",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA86123",
+      "biosample": "SAMN02981414",
+      "origin_reported": "China",
+      "release_date": "2012-12-12",
+      "total_sequence_length_bp": 327669411,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_000317415.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000317415.1/",
+      "source_report_sha256_canonical_json": "628995f1741ced3d1b9e119bb1211e226f5ba028400368845357f4e2b4fcbec7",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_000499845.2",
+      "current_accession": "GCA_000499845.2",
+      "paired_accession": "GCF_000499845.2",
+      "organism": "Phaseolus vulgaris",
+      "tax_id": 3885,
+      "cultivar_or_isolate": {
+        "cultivar": "G19833"
+      },
+      "assembly_name": "P. vulgaris v2.0",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA41439",
+      "biosample": "SAMN02981484",
+      "origin_reported": null,
+      "release_date": "2024-04-23",
+      "total_sequence_length_bp": 537154354,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_000499845.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000499845.2/",
+      "source_report_sha256_canonical_json": "588513801a18ba9dcd97ffc854c798f58d4251c47bbf821de6126a665ede0fde",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_001433935.1",
+      "current_accession": "GCA_001433935.1",
+      "paired_accession": "GCF_001433935.1",
+      "organism": "Oryza sativa Japonica Group",
+      "tax_id": 39947,
+      "cultivar_or_isolate": {
+        "cultivar": "Nipponbare"
+      },
+      "assembly_name": "IRGSP-1.0",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJDB1747",
+      "biosample": "SAMD00000397",
+      "origin_reported": "not applicable",
+      "release_date": "2015-10-10",
+      "total_sequence_length_bp": 373795655,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_001433935.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001433935.1/",
+      "source_report_sha256_canonical_json": "391f028fb8d62e35a4978be7cf7cdbf8d8a9716c6ba94597490b1c30def412ce",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_003713225.1",
+      "current_accession": "GCA_003713225.1",
+      "paired_accession": "GCF_003713225.1",
+      "organism": "Coffea arabica",
+      "tax_id": 13443,
+      "cultivar_or_isolate": {
+        "cultivar": "Caturra red",
+        "isolate": "CCC135-36",
+        "sex": "hermaphrodite"
+      },
+      "assembly_name": "Cara_1.0",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA497895",
+      "biosample": "SAMN10272287",
+      "origin_reported": "Colombia: Cenicafe Estacion Central Naranjal, Chinchina, Caldas",
+      "release_date": "2018-11-08",
+      "total_sequence_length_bp": 1094291418,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_003713225.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003713225.1/",
+      "source_report_sha256_canonical_json": "edd6315dafe4c3122daa1b71e7a7e71ce69f7338d9e946698f01eaf7f081eb7e",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCA_004837865.1",
+      "current_accession": "GCA_004837865.1",
+      "paired_accession": null,
+      "organism": "Musa balbisiana",
+      "tax_id": 52838,
+      "cultivar_or_isolate": {
+        "isolate": "DH-PKW"
+      },
+      "assembly_name": "BananaB_V1",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA432894",
+      "biosample": "SAMN08469760",
+      "origin_reported": "France: Montreal",
+      "release_date": "2019-07-09",
+      "total_sequence_length_bp": 492775286,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_004837865.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004837865.1/",
+      "source_report_sha256_canonical_json": "e89748debececf73110d311612e44b8167d57ea3b0e2bc0f6b526bae15f0d70e"
+    },
+    {
+      "accession": "GCA_011075055.1",
+      "current_accession": "GCA_011075055.1",
+      "paired_accession": "GCF_011075055.1",
+      "organism": "Mangifera indica",
+      "tax_id": 29780,
+      "cultivar_or_isolate": {
+        "cultivar": "Alphonso"
+      },
+      "assembly_name": "CATAS_Mindica_2.1",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA487154",
+      "biosample": "SAMN09899728",
+      "origin_reported": "China: Danzhou, Hainan",
+      "release_date": "2020-03-10",
+      "total_sequence_length_bp": 391961648,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_011075055.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_011075055.1/",
+      "source_report_sha256_canonical_json": "142941cbf43305d82f32694faae14240d26c3193d75454cc576b0e8e5aa82367"
+    },
+    {
+      "accession": "GCA_018408905.1",
+      "current_accession": "GCA_018408905.1",
+      "paired_accession": null,
+      "organism": "Persea americana",
+      "tax_id": 3435,
+      "cultivar_or_isolate": {
+        "cultivar": "Hass",
+        "isolate": "OnMH2019"
+      },
+      "assembly_name": "UQ_Hass_1.0",
+      "assembly_status": "current",
+      "assembly_level": "Contig",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA694184",
+      "biosample": "SAMN17838873",
+      "origin_reported": "Australia: Nambour",
+      "release_date": "2021-05-19",
+      "total_sequence_length_bp": 749127306,
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_018408905.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_018408905.1/",
+      "source_report_sha256_canonical_json": "aba996d39f71d2e4efeb97847bc0efa88998f564be17002cc7631dd17b39827a"
+    },
+    {
+      "accession": "GCF_000208745.1",
+      "current_accession": "GCF_000208745.1",
+      "paired_accession": "GCA_000208745.2",
+      "organism": "Theobroma cacao",
+      "tax_id": 3641,
+      "cultivar_or_isolate": {
+        "cultivar": "B97-61/B2"
+      },
+      "assembly_name": "Criollo_cocoa_genome_V2",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJEB14326",
+      "biosample": "SAMEA4028428",
+      "origin_reported": null,
+      "release_date": "2016-07-09",
+      "total_sequence_length_bp": 324719311,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000208745.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208745.1/",
+      "source_report_sha256_canonical_json": "e2c7a3b47c4effa2d8377ec02db83c7c78e569161192d6160ab9257a68028a28",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_000226075.1",
+      "current_accession": "GCF_000226075.1",
+      "paired_accession": "GCA_000226075.1",
+      "organism": "Solanum tuberosum",
+      "tax_id": 4113,
+      "cultivar_or_isolate": {
+        "cultivar": "DM 1-3 516 R44"
+      },
+      "assembly_name": "SolTub_3.0",
+      "assembly_status": "current",
+      "assembly_level": "Scaffold",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA63145",
+      "biosample": "SAMN02981305",
+      "origin_reported": null,
+      "release_date": "2011-09-19",
+      "total_sequence_length_bp": 705779115,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000226075.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000226075.1/",
+      "source_report_sha256_canonical_json": "7db623a727f72100e492e7cc99eb846910bd73033b9553368788c0dd3b9e04f8"
+    },
+    {
+      "accession": "GCF_000313855.2",
+      "current_accession": "GCF_000313855.2",
+      "paired_accession": "GCA_000313855.2",
+      "organism": "Musa acuminata subsp. malaccensis",
+      "tax_id": 214687,
+      "cultivar_or_isolate": {
+        "strain": "Doubled-haploid Pahang (DH-Pahang)"
+      },
+      "assembly_name": "ASM31385v2",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJEA82777",
+      "biosample": "SAMEA2272344",
+      "origin_reported": null,
+      "release_date": "2012-11-14",
+      "total_sequence_length_bp": 472231289,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000313855.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000313855.2/",
+      "source_report_sha256_canonical_json": "fbacaa9adcdbdc505045501dfc03d52f84b52bbf93b0830e006de5eb4db1c689",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_000317415.1",
+      "current_accession": "GCF_000317415.1",
+      "paired_accession": "GCA_000317415.1",
+      "organism": "Citrus sinensis",
+      "tax_id": 2711,
+      "cultivar_or_isolate": {
+        "cultivar": "Valencia"
+      },
+      "assembly_name": "Csi_valencia_1.0",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA86123",
+      "biosample": "SAMN02981414",
+      "origin_reported": "China",
+      "release_date": "2012-12-12",
+      "total_sequence_length_bp": 327669411,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000317415.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000317415.1/",
+      "source_report_sha256_canonical_json": "3dc0d1ae542893e5e8dcd237a89a8b90822d23d471c4996478eec6d9fa3115b2",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_000499845.2",
+      "current_accession": "GCF_000499845.2",
+      "paired_accession": "GCA_000499845.2",
+      "organism": "Phaseolus vulgaris",
+      "tax_id": 3885,
+      "cultivar_or_isolate": {
+        "cultivar": "G19833"
+      },
+      "assembly_name": "P. vulgaris v2.0",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA41439",
+      "biosample": "SAMN02981484",
+      "origin_reported": null,
+      "release_date": "2024-04-23",
+      "total_sequence_length_bp": 537154354,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000499845.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000499845.2/",
+      "source_report_sha256_canonical_json": "c43e83eefe4cd486cd1ba6fab8f9c588a3dd9251cbc05c0605c2536337072af6",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_001433935.1",
+      "current_accession": "GCF_001433935.1",
+      "paired_accession": "GCA_001433935.1",
+      "organism": "Oryza sativa Japonica Group",
+      "tax_id": 39947,
+      "cultivar_or_isolate": {
+        "cultivar": "Nipponbare"
+      },
+      "assembly_name": "IRGSP-1.0",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJDB1747",
+      "biosample": "SAMD00000397",
+      "origin_reported": "not applicable",
+      "release_date": "2015-10-10",
+      "total_sequence_length_bp": 373795655,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001433935.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001433935.1/",
+      "source_report_sha256_canonical_json": "713dedb295c8bdaba370605c93eb056579fb1cd4c1fee09ee8180bb9d951d70b",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_001659605.2",
+      "current_accession": "GCF_001659605.2",
+      "paired_accession": "GCA_001659605.2",
+      "organism": "Manihot esculenta",
+      "tax_id": 3983,
+      "cultivar_or_isolate": {
+        "cultivar": "AM560-2"
+      },
+      "assembly_name": "M.esculenta_v8",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA234389",
+      "biosample": "SAMN04116956",
+      "origin_reported": "Colombia",
+      "release_date": "2021-08-13",
+      "total_sequence_length_bp": 639586700,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001659605.2/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001659605.2/",
+      "source_report_sha256_canonical_json": "7f1a43d1e0167af4bf455188b61a228e180f874e54dfcfa610b34e2ae96831a0"
+    },
+    {
+      "accession": "GCF_003713225.1",
+      "current_accession": "GCF_003713225.1",
+      "paired_accession": "GCA_003713225.1",
+      "organism": "Coffea arabica",
+      "tax_id": 13443,
+      "cultivar_or_isolate": {
+        "cultivar": "Caturra red",
+        "isolate": "CCC135-36",
+        "sex": "hermaphrodite"
+      },
+      "assembly_name": "Cara_1.0",
+      "assembly_status": "suppressed",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJNA497895",
+      "biosample": "SAMN10272287",
+      "origin_reported": "Colombia: Cenicafe Estacion Central Naranjal, Chinchina, Caldas",
+      "release_date": "2018-11-08",
+      "total_sequence_length_bp": 1094291418,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_003713225.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003713225.1/",
+      "source_report_sha256_canonical_json": "a3cf70d9110ec524da0b7ea6e46ad106726a450d1092fcb645d509656e990fed",
+      "genome_notes": [
+        "superseded by newer assembly for species"
+      ]
+    },
+    {
+      "accession": "GCF_902167145.1",
+      "current_accession": "GCF_902167145.1",
+      "paired_accession": "GCA_902167145.1",
+      "organism": "Zea mays",
+      "tax_id": 4577,
+      "cultivar_or_isolate": {
+        "cultivar": "B73"
+      },
+      "assembly_name": "Zm-B73-REFERENCE-NAM-5.0",
+      "assembly_status": "current",
+      "assembly_level": "Chromosome",
+      "assembly_type": "haploid",
+      "bioproject": "PRJEB32225",
+      "biosample": "SAMEA5569141",
+      "origin_reported": null,
+      "release_date": "2020-03-21",
+      "total_sequence_length_bp": 2182075994,
+      "source_database": "SOURCE_DATABASE_REFSEQ",
+      "status": "metadata_recuperados",
+      "sequence_downloaded": false,
+      "source_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_902167145.1/dataset_report",
+      "record_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902167145.1/",
+      "source_report_sha256_canonical_json": "ca9a9c29696d9b3301f7b58a7915d33796508ece32f9c7f7cb046bf91e89bfce"
+    }
+  ],
+  "note": "Assembly status as reported by NCBI at retrieval. Suppressed records retained for traceability, not recommended as current references. These are actual assembly metadata, not downloaded nuclear FASTA. Paired current accessions may represent the same underlying assembly; do not double-count.",
+  "additional_external_reference": [
+    {
+      "accession": "GWHCAXY00000000",
+      "organism": "Musa x paradisiaca",
+      "cultivar_or_isolate": {
+        "cultivar": "Batard (AAB)"
+      },
+      "total_sequence_length_bp": 1414463603,
+      "provider": "NGDC Genome Warehouse",
+      "bioproject": "PRJCA015888",
+      "biosample": "SAMC1171806",
+      "assembly_level": "chromosome-level draft",
+      "genome_representation": "partial nuclear genome",
+      "source_url": "https://ngdc.cncb.ac.cn/gwh/Assembly/reviewer/nqIfOTpCtsMRttrQgYRpJRkvCPGEfwMIxmXWyNgXMHUtjRNhyZUyDApTkrJKgPjt/",
+      "publication_doi": "10.1016/j.xplc.2023.100766",
+      "status": "metadata_publicados_consultados",
+      "sequence_downloaded": false
+    }
+  ]
+}
